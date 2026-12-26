@@ -1,20 +1,20 @@
-# StreamBox
+ StreamBox
 
 StreamBox is a movie discovery and watch-list demo built with React. Browse a sample movie catalog, search and filter titles, track watch progress, and save movies to My List. The project also includes a sample video player and links to find official trailers and music videos.
 
-## Features
+Features
 
-- Browse trending, recommended, and continue-watching rows
-- Search movie titles and filter by genre
-- Track demo watch progress and reset it
-- Add or remove movies from My List
-- Save profile state to PostgreSQL, with browser storage as a fallback
-- Play a captioned sample video
-- Find official trailers and Amharic music videos through YouTube search links
+ Browse trending, recommended, and continue-watching rows
+ Search movie titles and filter by genre
+ Track demo watch progress and reset it
+ Add or remove movies from My List
+ Save profile state to PostgreSQL, with browser storage as a fallback
+ Play a captioned sample video
+ Find official trailers and Amharic music videos through YouTube search links
 
 > StreamBox is a learning/demo project. It does not provide full movie streaming or user sign-in. A browser-generated profile ID is used to associate saved state.
 
-## Use-case diagram
+ Use-case diagram
 
 ```mermaid
 flowchart LR
@@ -48,21 +48,21 @@ flowchart LR
     watchlist -. "browser fallback" .-> localStorage
 ```
 
-## Technologies
+ Technologies
 
 - JavaScript, React, and Vite
 - Node.js and Express for the API
 - PostgreSQL for the movie catalog and saved profile state
 - CSS for styling
 
-## Run locally
+ Run locally
 
-### Prerequisites
+ Prerequisites
 
-- Node.js and npm
-- PostgreSQL running locally
+ Node.js and npm
+PostgreSQL running locally
 
-### Setup
+ Setup
 
 1. Install dependencies:
 
